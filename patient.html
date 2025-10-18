@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patients</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="patient.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <nav class="nav">
+          <div class="logo">
+            <img src="patients/logo.png" alt="logo" />
+            <p>medtrack</p>
+          </div>
+          <ul class="nav-links">
+            <li class="home">
+              <a href="index.html">Home</a>
+            </li>
+            <li class="patients">
+              <a href="patient.html">Patients</a>
+            </li>
+            <li class="about">
+              <a href="facts.html">Facts</a>
+            </li>
+            <li class="admission">
+              <a href="admission.html">Admission</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <h2 class="title">Patient Profile</h2>
+      <div class="patient-div">
+        <div class="patient">
+          <div class="details">
+            <div class="patient-img">
+              <img src="patients/patient1.avif" alt="patient1" />
+            </div>
+            <h3>Sasha Doe</h3>
+            <p class="dob"><span>Date of Birth:</span> 24th December 1975</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Elumelu</p>
+            <p class="nurse"><span>Nurse:</span> Ibijoke RN</p>
+            <p class="diagnosis">
+              <span>Reason for admission:</span> Cholecystitis
+            </p>
+            <p class="condition stable"><span>Condition:</span> Stable</p>
+            <p class="discharge">
+              <span>Expected Discharge Date:</span> 01 Aug 2025
+            </p>
+            <button class="hide">Hide Details</button>
+          </div>
+          <div class="visible">
+            <p class="room-num"><span>Room Number:</span> 306</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Elumelu</p>
+            <p class="nurse"><span>Nurse:</span> Ibijoke RN</p>
+            <button class="view">View Details</button>
+          </div>
+        </div>
+        <div class="patient">
+          <div class="details">
+            <div class="patient-img">
+              <img src="patients/patient2.avif" alt="patient2" />
+            </div>
+            <h3>Jane Doherty</h3>
+            <p class="dob"><span>Date of Birth:</span> 17th October 2002</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Elumelu</p>
+            <p class="nurse"><span>Nurse:</span> Emmanuel RN</p>
+            <p class="diagnosis">
+              <span>Reason for admission:</span> Bilateral Hip Fracture
+            </p>
+            <p class="condition critical"><span>Condition:</span> Critical</p>
+            <p class="discharge">
+              <span>Expected Discharge Date:</span> 15 Aug 2025
+            </p>
+            <button class="hide">Hide Details</button>
+          </div>
+          <div class="visible">
+            <p class="room-num"><span>Room Number:</span> 108</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Elumelu</p>
+            <p class="nurse"><span>Nurse:</span> Emmanuel RN</p>
+            <button class="view">View Details</button>
+          </div>
+        </div>
+        <div class="patient">
+          <div class="details">
+            <div class="patient-img">
+              <img src="patients/patient3.avif" alt="patient3" />
+            </div>
+            <h3>Elena Hildard</h3>
+            <p class="dob"><span>Date of Birth:</span>15th June 1990</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Mohammed</p>
+            <p class="nurse"><span>Nurse:</span> Ibijoke RN</p>
+            <p class="diagnosis">
+              <span>Reason for admission:</span> Hypertension
+            </p>
+            <p class="condition critical"><span>Condition:</span> Critical</p>
+            <p class="discharge">
+              <span>Expected Discharge Date:</span> 17 Aug 2025
+            </p>
+            <button class="hide">Hide Details</button>
+          </div>
+          <div class="visible">
+            <p class="room-num"><span>Room Number:</span> 103</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Mohammed</p>
+            <p class="nurse"><span>Nurse:</span> Ibijoke RN</p>
+            <button class="view">View Details</button>
+          </div>
+        </div>
+        <div class="patient">
+          <div class="details">
+            <div class="patient-img">
+              <img src="patients/patient4.avif" alt="patient4" />
+            </div>
+            <h3>John Doe</h3>
+            <p class="dob"><span>Date of Birth:</span> 24th September 1997</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Mohammed</p>
+            <p class="nurse"><span>Nurse:</span> Emmanuel RN</p>
+            <p class="diagnosis">
+              <span>Reason for admission:</span> Cholecystitis
+            </p>
+            <p class="condition stable"><span>Condition:</span> Stable</p>
+            <p class="discharge">
+              <span>Expected Discharge Date:</span> 01 Aug 2025
+            </p>
+            <button class="hide">Hide Details</button>
+          </div>
+          <div class="visible">
+            <p class="room-num"><span>Room Number:</span> 403</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Mohammed</p>
+            <p class="nurse"><span>Nurse:</span> Emmanuel RN</p>
+            <button class="view">View Details</button>
+          </div>
+        </div>
+        <div class="patient">
+          <div class="details">
+            <div class="patient-img">
+              <img src="patients/patient5.avif" alt="patient5" />
+            </div>
+            <h3>Victor Smith</h3>
+            <p class="dob"><span>Date of Birth:</span> 6th May 1987</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Ernest</p>
+            <p class="nurse"><span>Nurse:</span> Emmanuel RN</p>
+            <p class="diagnosis">
+              <span>Reason for admission:</span> COPD exarcerbation
+            </p>
+            <p class="condition critical"><span>Condition:</span> Critical</p>
+            <p class="discharge">
+              <span>Expected Discharge Date:</span> 20th Aug 2025
+            </p>
+            <button class="hide">Hide Details</button>
+          </div>
+          <div class="visible">
+            <p class="room-num"><span>Room Number:</span> 111</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Elumelu</p>
+            <p class="nurse"><span>Nurse:</span> Emmanuel RN</p>
+            <button class="view">View Details</button>
+          </div>
+        </div>
+        <div class="patient">
+          <div class="details">
+            <div class="patient-img">
+              <img src="patients/patient6.avif" alt="patient6" />
+            </div>
+            <h3>Thomas Davidson</h3>
+            <p class="dob"><span>Date of Birth:</span> 10th March 2003</p>
+            <p class="hcp"><span>Health Care Provider:</span> Dr Emmanuel</p>
+            <p class="nurse"><span>Nurse:</span> Ibijoke RN</p>
+            <p class="diagnosis"><span>Reason for admission:</span> GERD</p>
+            <p class="condition stable"><span>Condition:</span> Stable</p>
+            <p class="discharge">
+              <span>Expected Discharge Date:</span> 01 Aug 2025
+            </p>
+            <button class="hide">Hide Details</button>
+          </div>
+          <div class="visible">
+            <p class="room-num"><span>Room Number:</span> 207</p>
+            <p class="hcp"><span>Health Care Provider:</span>Dr Ernest</p>
+            <p class="nurse"><span>Nurse:</span> Ibijoke RN</p>
+            <button class="view">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="patient.js"></script>
+  </body>
+</html>

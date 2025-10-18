@@ -1,0 +1,129 @@
+body {
+  line-height: 1.4;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  font-size: 14px;
+  justify-content: center;
+  align-items: center;
+  background-color: #bde0fe;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 4rem;
+  display: flex;
+}
+
+.logo img {
+  width: 100%;
+  margin-right: -2rem;
+}
+
+.logo p {
+  font-size: 12px;
+  margin-top: 2rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #000000;
+}
+
+.nav-links li a:hover {
+  color: #cdb4db;
+}
+
+.form-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+form {
+  width: 350px;
+}
+
+input {
+  width: 100%;
+}
+
+button {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #bde0fe;
+  background-color: #e0e0e0;
+  font-family: inherit;
+}
+
+button:hover {
+  background-color: #cdb4db;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-group > label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.radio-option:hover {
+  background-color: #f8f9fa;
+}
+
+.radio-option input[type='radio'] {
+  margin-right: 12px;
+  cursor: pointer;
+  /* Enhanced radio button styling */
+  width: 18px;
+  height: 18px;
+  accent-color: #007bff;
+}
+
+.radio-option label {
+  cursor: pointer;
+  margin: 0;
+  font-weight: normal;
+  color: #555;
+}
+
+input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #fff;
+  margin: 5px 0px;
+}
